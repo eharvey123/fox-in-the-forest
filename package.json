@@ -3,6 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "description": "Real-time multiplayer web clone of The Fox in the Forest card game",
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
     "dev": "concurrently -n server,client -c green,cyan \"tsx watch server/index.ts\" \"vite --config client/vite.config.ts\"",
     "build:client": "vite build --config client/vite.config.ts",

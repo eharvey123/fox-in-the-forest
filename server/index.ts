@@ -171,7 +171,7 @@ export function createAppServer() {
 
 if (require.main === module) {
   const { server } = createAppServer();
-  server.listen(PORT, () => {
-    console.log(`Fox in the Forest server listening on http://localhost:${PORT}`);
+  server.listen(PORT, '0.0.0.0', () => {
+    console.log(`Fox in the Forest server listening on http://0.0.0.0:${PORT}`);
   });
 }

@@ -16,6 +16,12 @@ A real-time multiplayer web clone of the 2-player fairy-tale trick-taking card g
 - **Multiplayer & Solo AI**: 4-character room codes, shareable invite links (`?room=XXXX`), token-based reconnect on refresh/disconnect, in-game log & chat drawer, ready-sync between rounds, rematch support, and a heuristic **Forest Fox AI** opponent.
 - **Storybook Artwork & Mobile UX**: Custom ink-and-watercolor woodland illustrations for all characters, suits, and the Swan & Fox card back, Web Audio sound effects (with mute toggle), and a responsive phone layout featuring a tap-to-inspect & confirm card action bar, wrapped 2-row hand, and Web Share API invite support.
 
+## Deploy to Render (Free, No Card Required)
+
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/eharvey123/fox-in-the-forest)
+
+Render's free web service tier supports Node.js and persistent WebSockets for Socket.IO multiplayer. Note that free services spin down after ~15 minutes of inactivity and take about a minute to wake up on the next visit.
+
 ## Getting Started
 
 ```bash
